@@ -49,7 +49,7 @@ jobs:
         aws s3 sync ./dist s3://${{ env.S3_BUCKET_NAME }}/ --delete
       env:
         # **ACTION REQUIRED:** Replace with your S3 bucket name (e.g., your-app-bucket-name)
-        S3_BUCKET_NAME: your-s3-bucket-name
+        S3_BUCKET_NAME: katkevweddingwebsite
 
     # This step creates an invalidation to force CloudFront to fetch new content from S3
     - name: Invalidate CloudFront Cache
