@@ -1,0 +1,23 @@
+/* App-level structure overrides */
+#root {
+  max-width: 100%;
+}
+
+/* Mobile responsive styles */
+@media (min-width: 769px) {
+  .mobile-menu-button {
+    display: none !important;
+  }
+  .mobile-nav {
+    display: none !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .desktop-nav {
+    display: none !important;
+  }
+  .mobile-menu-button {
+    display: block !important;
+  }
+}
