@@ -107,7 +107,7 @@ export default function DetailsPage() {
           </div>
 
           <div>
-            <h3 style={subheadingStyle}>Sunday, September 20, 2026</h3>
+            <h3 style={subheadingStyle}>Sunday, October 4th, 2026</h3>
             <p style={textStyle}>
               <strong>Farewell</strong><br />
               10:00 AM - 1:00 PM<br />

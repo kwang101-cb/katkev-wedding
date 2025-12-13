@@ -22,7 +22,7 @@ export default function FAQPage() {
     },
     {
       question: "When should I arrive and depart?",
-      answer: "We recommend arriving at the chateau by Thursday, September 17 in time for the Welcome Reception at 6:00 PM. Most guests will depart on Sunday, September 20 after the Farewell Brunch. If you need to adjust your schedule, please let us know and we can help coordinate."
+      answer: "We recommend arriving at the chateau by Thursday, October 1st in time for the Welcome Reception at 6:00 PM. Most guests will depart on Sunday, October 4 after the Farewell Brunch. If you need to adjust your schedule, please let us know and we can help coordinate."
     },
     {
       question: "What airport should I fly into?",
