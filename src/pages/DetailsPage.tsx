@@ -149,7 +149,7 @@ export default function DetailsPage() {
       <section style={sectionStyle}>
         <h2 style={headingStyle}>Weather & What to Bring</h2>
         <p style={textStyle}>
-          Late September / Early October in Tuscany is beautiful! Expect daytime temperatures around 60-70°F (16-21°C) with
+          Late September / Early October in France is beautiful! Expect daytime temperatures around 60-70°F (16-21°C) with
           cooler evenings around 55 (13°C). We recommend:
         </p>
         <ul style={{

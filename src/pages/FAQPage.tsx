@@ -14,11 +14,11 @@ export default function FAQPage() {
   const faqs: FAQItem[] = [
     {
       question: "What is the dress code?",
-      answer: "The ceremony and reception are Formal/Black Tie Optional. The ceremony will be outdoors in an olive grove, so please consider comfortable footwear for grass and cobblestones. Ladies, block heels or wedges are recommended! For other events throughout the weekend, smart casual attire is appropriate."
+      answer: "The ceremony and reception are Formal/Black Tie Optional. The ceremony will be outdoors, weather pending, so please consider comfortable footwear for grass and cobblestones. Ladies, block heels or wedges are recommended! For other events throughout the weekend, smart casual attire is appropriate."
     },
     {
       question: "Are children welcome?",
-      answer: "We love your little ones, but we've decided to make this an adults-only celebration. We hope this allows parents to relax and enjoy the weekend in beautiful Tuscany!"
+      answer: "We love your little ones, but we've decided to make this an adults-only celebration. We hope this allows parents to relax and enjoy the weekend in beautiful France!"
     },
     {
       question: "When should I arrive and depart?",
@@ -26,7 +26,7 @@ export default function FAQPage() {
     },
     {
       question: "What airport should I fly into?",
-      answer: "We recommend Paris Airport as it's the most common - but it will take more travel to arrive at the chateau. We typically suggest people flying into Paris, before taking the train down to Bordeaux. From there, its a one hour drive to the chateau!"
+      answer: "There are two options. You can fly into Bordeaux Airport (BOD) or Paris Airport (CDG). We recommend Bordeaux Airport as it's the closest and offers the most convenient access to the French countryside, but this will likely require a connecting flight for most of you. From the Bordeaux Airport, its a one hour drive to the chateau!"
     },
     {
       question: "Do I need to rent a car?",
@@ -78,7 +78,7 @@ export default function FAQPage() {
     },
     {
       question: "Who do I contact if I have more questions?",
-      answer: <>Feel free to reach out to us directly with any questions or concerns. We're here to help make your journey to Tuscany as smooth as possible! You can also check our <a href="/details" style={{ color: accent, textDecoration: 'underline' }}>Details</a> and <a href="/travel" style={{ color: accent, textDecoration: 'underline' }}>Travel</a> pages for more information.</>
+      answer: <>Feel free to reach out to us directly with any questions or concerns. We're here to help make your journey to France as smooth as possible! You can also check our <a href="/details" style={{ color: accent, textDecoration: 'underline' }}>Details</a> and <a href="/travel" style={{ color: accent, textDecoration: 'underline' }}>Travel</a> pages for more information.</>
     }
   ]
 
@@ -110,7 +110,7 @@ export default function FAQPage() {
         marginBottom: isMobile ? 32 : 48,
         color: '#666'
       }}>
-        Everything you need to know about celebrating with us in Tuscany
+        Everything you need to know about celebrating with us in France
       </p>
 
       <div style={{ marginTop: isMobile ? 24 : 32 }}>

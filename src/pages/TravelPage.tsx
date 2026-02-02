@@ -118,7 +118,7 @@ export default function TravelPage() {
           </p>
           <div style={boxStyle}>
             <p style={textStyle}>
-              <strong>Bordeaux Airport (FLR)</strong><br/>
+              <strong>Bordeaux Airport (BOD)</strong><br/>
               Distance to Chateau: ~1 hour<br/>
               Airlines: American Airlines, Iberia, Turkish Airlines, KLM, Delta,and more<br/>
               Note: Most US travelers will connect through major European hubs (Paris)
@@ -213,7 +213,7 @@ export default function TravelPage() {
             <strong>GPS Coordinates:</strong> 45.0830 N, 0.0016° E
           </p>
           <p style={textStyle}>
-            <strong>From Bordeaux Airport (FLR):</strong><br/>
+            <strong>From Bordeaux Airport (BOD):</strong><br/>
             Please see this <a href="https://www.google.com/maps/dir/Bordeaux+A%C3%A9roport+(BOD),+M%C3%A9rignac,+France/Ch%C3%A2teau+de+la+Valouze,+24490+La+Roche-Chalais,+France/@45.1279199,-0.2140204,10.86z/data=!4m14!4m13!1m5!1m1!1s0xd54daf55f7d4389:0x610c52b21795ac26!2m2!1d-0.7129039!2d44.82968!1m5!1m1!1s0x47fffd5733be2973:0x2505176c062c4961!2m2!1d0.0111972!2d45.140968!5i2?entry=ttu&g_ep=EgoyMDI1MTEyMy4xIKXMDSoASAFQAw%3D%3D" target="_blank" style={{ color: accent }}>route</a> for driving directions
           </p>
           <p style={{

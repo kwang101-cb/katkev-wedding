@@ -93,7 +93,7 @@ export default function RSVPPage() {
         fontSize: isMobile ? 16 : 18,
         marginBottom: isMobile ? 24 : 32
       }}>
-        We can't wait to celebrate with you! Please let us know if you'll be joining us in Tuscany.
+        We can't wait to celebrate with you! Please let us know if you'll be joining us in France.
       </p>
 
       {submitStatus === 'success' && (
